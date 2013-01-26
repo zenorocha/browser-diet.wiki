@@ -40,9 +40,13 @@ List of articles that helped you to base your knowledge about certain tip.
 * [Yahoo! Best Practices - Don't Scale Images in HTML](http://developer.yahoo.com/performance/rules.html#no_scale)
 * [Google Speed - Specify image dimensions](https://developers.google.com/speed/docs/best-practices/rendering?hl=pt-BR#SpecifyImageDimensions)
 
-32 - Make JavaScript and CSS External.
+32 - Evite códigos inline
 
 * [Yahoo! Best Practices - Make JavaScript and CSS External](http://developer.yahoo.com/performance/rules.html#external)
+
+33 - Comprima o HTML
+
+* [Google Speed - Minify HTML](https://developers.google.com/speed/docs/best-practices/payload?hl=pt-BR#MinifyHTML)
 
 ## CSS Tips
 
