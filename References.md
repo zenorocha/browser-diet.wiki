@@ -17,6 +17,7 @@ List of articles that helped you to base your knowledge about certain tip.
 * [FrontEnd Development Guidelines](http://taitems.github.com/Front-End-Development-Guidelines/)
 * [Front-end performance for web designers and front-end developers](http://csswizardry.com/2013/01/front-end-performance-for-web-designers-and-front-end-developers/)
 * [Performance Calendar](http://calendar.perfplanet.com/2012/)
+* [Por uma Web mais rápida: 26 técnicas de otimização de Sites](http://blog.caelum.com.br/por-uma-web-mais-rapida-26-tecnicas-de-otimizacao-de-sites)
 
 ### People
 
