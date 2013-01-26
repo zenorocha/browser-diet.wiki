@@ -39,6 +39,7 @@ List of articles that helped you to base your knowledge about certain tip.
 31 - Não escale imagens no HTML
 
 * [Yahoo! Best Practices - Don't Scale Images in HTML](http://developer.yahoo.com/performance/rules.html#no_scale)
+* [Google Speed - Specify image dimensions](https://developers.google.com/speed/docs/best-practices/rendering?hl=pt-BR#SpecifyImageDimensions)
 
 32 - Make JavaScript and CSS External.
 
