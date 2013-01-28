@@ -11,12 +11,20 @@ List of articles that helped you to base your knowledge about certain tip.
 
 ### Web
 
+### en-us
+
 * [Yahoo! Best Practices](http://developer.yahoo.com/performance/rules.html)
 * [Google Speed](https://developers.google.com/speed/pagespeed/?hl=pt-BR)
 * [14 Rules for Faster-Loading Web Sites](http://stevesouders.com/hpws/rules.php)
 * [FrontEnd Development Guidelines](http://taitems.github.com/Front-End-Development-Guidelines/)
 * [Front-end performance for web designers and front-end developers](http://csswizardry.com/2013/01/front-end-performance-for-web-designers-and-front-end-developers/)
 * [Performance Calendar](http://calendar.perfplanet.com/2012/)
+
+### pt-br
+
+* [Tableless - Performance Front-end I](http://tableless.com.br/performance-frontend-parte1)
+* [Tableless - Performance Front-end II](http://tableless.com.br/performance-frontend-parte2)
+* [Caelum - Por uma Web mais rápida: 26 técnicas de otimização de sites](http://blog.caelum.com.br/por-uma-web-mais-rapida-26-tecnicas-de-otimizacao-de-sites/)
 
 ### People
 
