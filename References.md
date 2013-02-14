@@ -73,23 +73,9 @@ List of articles that helped you to base your knowledge about certain tip.
 
 ## JavaScript Tips
 
-7 - Lorem ipsum dolor sit amet.
+### 4 - Lorem ipsum dolor sit amet.
 
-* [Article X](#)
-* [Article Y](#)
-* [Article Z](#)
-
-8 - Lorem ipsum dolor sit amet.
-
-* [Article X](#)
-* [Article Y](#)
-* [Article Z](#)
-
-9 - Lorem ipsum dolor sit amet.
-
-* [Article X](#)
-* [Article Y](#)
-* [Article Z](#)
+* [Front-End Development Guidelines - JavaScript Loop Cache Array Length](http://taitems.github.com/Front-End-Development-Guidelines/#javascriptLoopCacheArrayLength)
 
 ## jQuery Tips
 
