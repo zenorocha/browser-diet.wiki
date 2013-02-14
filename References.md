@@ -100,4 +100,4 @@ X - Evite manipulações no DOM
 X - Não use jQuery
 
 * [Addy Osmani - jQuery Proven Performance Tips & Tricks](http://addyosmani.com/jqprovenperformance/)
-* [$(this).attr('id') vs this.id](http://jsperf.com/el-attr-id-vs-el-id/2)
+* [JSPerf - $(this).attr('id') vs this.id](http://jsperf.com/el-attr-id-vs-el-id/2)
