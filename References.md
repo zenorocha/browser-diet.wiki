@@ -96,17 +96,7 @@ List of articles that helped you to base your knowledge about certain tip.
 X - Evite manipulações no DOM
 
 * [Nettuts - 10 ways to instantly increase your jQuery performance](http://net.tutsplus.com/tutorials/javascript-ajax/10-ways-to-instantly-increase-your-jquery-performance/)
-* [Article Y](#)
-* [Article Z](#)
 
-11 - Lorem ipsum dolor sit amet.
+X - Não use jQuery
 
-* [Article X](#)
-* [Article Y](#)
-* [Article Z](#)
-
-12 - Lorem ipsum dolor sit amet.
-
-* [Article X](#)
-* [Article Y](#)
-* [Article Z](#)
+* [Addy Osmani - jQuery Proven Performance Tips & Tricks](http://addyosmani.com/jqprovenperformance/)
