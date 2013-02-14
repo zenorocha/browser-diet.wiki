@@ -73,15 +73,16 @@ List of articles that helped you to base your knowledge about certain tip.
 
 ## JavaScript Tips
 
-### 4 - Lorem ipsum dolor sit amet.
+### 1 - Minimize Repaints e Reflows
 
-* [Front-End Development Guidelines - JavaScript Loop Cache Array Length](http://taitems.github.com/Front-End-Development-Guidelines/#javascriptLoopCacheArrayLength)
+* 1.1 [Front-End Development Guidelines - JavaScript Reflow](http://taitems.github.com/Front-End-Development-Guidelines/#javascriptReflow)
+* 1.2 [Nettuts - 10 ways to instantly increase your jQuery performance](http://net.tutsplus.com/tutorials/javascript-ajax/10-ways-to-instantly-increase-your-jquery-performance/)
+
+### 4 - Guarde o tamanho do Array
+
+* 4.1 [Front-End Development Guidelines - JavaScript Loop Cache Array Length](http://taitems.github.com/Front-End-Development-Guidelines/#javascriptLoopCacheArrayLength)
 
 ## jQuery Tips
-
-### 1 - Evite manipulações no DOM
-
-* 1.1 [Nettuts - 10 ways to instantly increase your jQuery performance](http://net.tutsplus.com/tutorials/javascript-ajax/10-ways-to-instantly-increase-your-jquery-performance/)
 
 ### 2 - Use sempre a última versão do jQuery
 
