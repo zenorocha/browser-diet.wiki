@@ -106,3 +106,7 @@ List of articles that helped you to base your knowledge about certain tip.
 
 * 3.1 [Addy Osmani - jQuery Proven Performance Tips & Tricks](http://addyosmani.com/jqprovenperformance/)
 * 3.2 [JSPerf - $(this).attr('id') vs this.id](http://jsperf.com/el-attr-id-vs-el-id/2)
+
+4 - Abuse do encadeamento de métodos
+
+* 4.1 [JSPerf - jQuery Chaining](http://jsperf.com/jquery-chaining/17)
