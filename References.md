@@ -93,9 +93,9 @@ List of articles that helped you to base your knowledge about certain tip.
 
 ## jQuery Tips
 
-10 - Lorem ipsum dolor sit amet.
+X - Evite manipulações no DOM
 
-* [Article X](#)
+* [Nettuts - 10 ways to instantly increase your jQuery performance](http://net.tutsplus.com/tutorials/javascript-ajax/10-ways-to-instantly-increase-your-jquery-performance/)
 * [Article Y](#)
 * [Article Z](#)
 
