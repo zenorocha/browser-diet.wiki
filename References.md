@@ -107,10 +107,6 @@ List of articles that helped you to base your knowledge about certain tip.
 * 3.1 [Addy Osmani - jQuery Proven Performance Tips & Tricks](http://addyosmani.com/jqprovenperformance/)
 * 3.2 [JSPerf - $(this).attr('id') vs this.id](http://jsperf.com/como-perder-peso-this-attr-id-vs-this-id)
 
-### 4 - for vs. each vs. for in vs. while reverso
-
-* 4.1 [Front-End Development Guidelines - jQuery For Loops](http://taitems.github.com/Front-End-Development-Guidelines/#jqueryForEachLoops)
-
 ### 5 - Abuse do encadeamento de métodos
 
 * 5.1 [JSPerf - jQuery Chaining](http://jsperf.com/jquery-chaining/17)
