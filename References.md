@@ -97,15 +97,19 @@ List of articles that helped you to base your knowledge about certain tip.
 
 * 1.1 [Nettuts - 10 ways to instantly increase your jQuery performance](http://net.tutsplus.com/tutorials/javascript-ajax/10-ways-to-instantly-increase-your-jquery-performance/)
 
-### 2 - for vs. each vs. for in vs. while reverso
+### 2 - Use sempre a última versão do jQuery
 
-* 2.1 [JSPerf - jquery.each vs for loop](http://jsperf.com/jquery-each-vs-for-loop/194)
-* 2.2 [JSFiddle - native loop vs jquery.each](http://jsfiddle.net/martinaglv/NcRsV/)
+* 2.1 [Addy Osmani - jQuery Proven Performance Tips & Tricks](http://addyosmani.com/jqprovenperformance/)
 
 ### 3 - Não use jQuery
 
 * 3.1 [Addy Osmani - jQuery Proven Performance Tips & Tricks](http://addyosmani.com/jqprovenperformance/)
 * 3.2 [JSPerf - $(this).attr('id') vs this.id](http://jsperf.com/como-perder-peso-this-attr-id-vs-this-id)
+
+### 4 - for vs. each vs. for in vs. while reverso
+
+* 4.1 [JSPerf - jquery.each vs for loop](http://jsperf.com/jquery-each-vs-for-loop/194)
+* 4.2 [JSFiddle - native loop vs jquery.each](http://jsfiddle.net/martinaglv/NcRsV/)
 
 ### 5 - Abuse do encadeamento de métodos
 
