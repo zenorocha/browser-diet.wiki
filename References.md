@@ -93,11 +93,11 @@ List of articles that helped you to base your knowledge about certain tip.
 
 ## jQuery Tips
 
-X - Evite manipulações no DOM
+1 - Evite manipulações no DOM
 
-* [Nettuts - 10 ways to instantly increase your jQuery performance](http://net.tutsplus.com/tutorials/javascript-ajax/10-ways-to-instantly-increase-your-jquery-performance/)
+* 1.1 [Nettuts - 10 ways to instantly increase your jQuery performance](http://net.tutsplus.com/tutorials/javascript-ajax/10-ways-to-instantly-increase-your-jquery-performance/)
 
-X - Não use jQuery
+3 - Não use jQuery
 
-* [Addy Osmani - jQuery Proven Performance Tips & Tricks](http://addyosmani.com/jqprovenperformance/)
-* [JSPerf - $(this).attr('id') vs this.id](http://jsperf.com/el-attr-id-vs-el-id/2)
+* 3.1 [Addy Osmani - jQuery Proven Performance Tips & Tricks](http://addyosmani.com/jqprovenperformance/)
+* 3.2 [JSPerf - $(this).attr('id') vs this.id](http://jsperf.com/el-attr-id-vs-el-id/2)
