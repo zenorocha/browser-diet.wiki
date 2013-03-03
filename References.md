@@ -92,7 +92,7 @@ List of articles that helped you to base your knowledge about certain tip.
 
 * 5.1 [JSPerf - jQuery Chaining](http://jsperf.com/jquery-chaining/17)
 
-### 3 - for vs. each vs. for in vs. while reverso
+### 3 - Use for ao invés de each
 
 * 4.1 [JSPerf - jquery.each vs for loop](http://jsperf.com/jquery-each-vs-for-loop/194)
 * 4.2 [JSFiddle - native loop vs jquery.each](http://jsfiddle.net/martinaglv/NcRsV/)
