@@ -84,20 +84,20 @@ List of articles that helped you to base your knowledge about certain tip.
 
 ## jQuery Tips
 
-### 2 - Use sempre a última versão do jQuery
+### 1 - Use sempre a última versão do jQuery
 
-* 2.1 [Addy Osmani - jQuery Proven Performance Tips & Tricks](http://addyosmani.com/jqprovenperformance/)
+* 2.1 [Addy Osmani - jQuery Proven Performance Tips & Tricks - #13](http://addyosmani.com/jqprovenperformance/)
 
-### 3 - Não use jQuery
+### 2 - Abuse do encadeamento de métodos
 
-* 3.1 [Addy Osmani - jQuery Proven Performance Tips & Tricks](http://addyosmani.com/jqprovenperformance/)
-* 3.2 [JSPerf - $(this).attr('id') vs this.id](http://jsperf.com/como-perder-peso-this-attr-id-vs-this-id)
+* 5.1 [JSPerf - jQuery Chaining](http://jsperf.com/jquery-chaining/17)
 
-### 4 - for vs. each vs. for in vs. while reverso
+### 3 - for vs. each vs. for in vs. while reverso
 
 * 4.1 [JSPerf - jquery.each vs for loop](http://jsperf.com/jquery-each-vs-for-loop/194)
 * 4.2 [JSFiddle - native loop vs jquery.each](http://jsfiddle.net/martinaglv/NcRsV/)
 
-### 5 - Abuse do encadeamento de métodos
+### 4 - Não use jQuery...
 
-* 5.1 [JSPerf - jQuery Chaining](http://jsperf.com/jquery-chaining/17)
+* 3.1 [Addy Osmani - jQuery Proven Performance Tips & Tricks - #43](http://addyosmani.com/jqprovenperformance/)
+* 3.2 [JSPerf - $(this).attr('id') vs this.id](http://jsperf.com/como-perder-peso-this-attr-id-vs-this-id)
