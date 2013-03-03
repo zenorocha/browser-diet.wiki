@@ -86,18 +86,23 @@ List of articles that helped you to base your knowledge about certain tip.
 
 ### 1 - Use sempre a última versão do jQuery
 
-* 2.1 [Addy Osmani - jQuery Proven Performance Tips & Tricks - #13](http://addyosmani.com/jqprovenperformance/)
+* 1.1 [Addy Osmani - jQuery Proven Performance Tips & Tricks - #13](http://addyosmani.com/jqprovenperformance/)
 
 ### 2 - Abuse do encadeamento de métodos
 
-* 5.1 [JSPerf - jQuery Chaining](http://jsperf.com/jquery-chaining/17)
+* 2.1 [JSPerf - jQuery Chaining](http://jsperf.com/jquery-chaining/17)
 
 ### 3 - Use for ao invés de each
 
-* 4.1 [JSPerf - jquery.each vs for loop](http://jsperf.com/jquery-each-vs-for-loop/194)
-* 4.2 [JSFiddle - native loop vs jquery.each](http://jsfiddle.net/martinaglv/NcRsV/)
+* 3.1 [JSPerf - jquery.each vs for loop](http://jsperf.com/jquery-each-vs-for-loop/194)
+* 3.2 [JSFiddle - native loop vs jquery.each](http://jsfiddle.net/martinaglv/NcRsV/)
 
-### 4 - Não use jQuery...
+### 4 - Seletores
 
-* 3.1 [Addy Osmani - jQuery Proven Performance Tips & Tricks - #43](http://addyosmani.com/jqprovenperformance/)
-* 3.2 [JSPerf - $(this).attr('id') vs this.id](http://jsperf.com/como-perder-peso-this-attr-id-vs-this-id)
+* 4.1 [Addy Osmani - jQuery Proven Performance Tips & Tricks - #21](http://addyosmani.com/jqprovenperformance/)
+* 4.1 [JSPerf - jquery selectors](http://jsperf.com/jquery-selectors-context/2)
+
+### 5 - Não use jQuery...
+
+* 5.1 [Addy Osmani - jQuery Proven Performance Tips & Tricks - #43](http://addyosmani.com/jqprovenperformance/)
+* 5.2 [JSPerf - $(this).attr('id') vs this.id](http://jsperf.com/como-perder-peso-this-attr-id-vs-this-id)
