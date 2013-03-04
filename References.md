@@ -80,6 +80,7 @@ If you need resources to learn about front-end performance here is the best plac
 
 * [MDN - Writing Efficient CSS](https://developer.mozilla.org/en-US/docs/CSS/Writing_Efficient_CSS)
 * [Steve Souders - Simplifying CSS selectors](http://www.stevesouders.com/blog/2009/06/18/simplifying-css-selectors/)
+* [CSS Wizardry - Writing efficient CSS selectors](http://csswizardry.com/2011/09/writing-efficient-css-selectors/)
 
 ## JavaScript
 
