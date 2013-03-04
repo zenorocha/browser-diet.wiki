@@ -1,6 +1,6 @@
 # References
 
-List of articles that helped you to base your knowledge about certain tip.
+If you need resources to learn about front-end performance here is the best place.
 
 ## General
 
