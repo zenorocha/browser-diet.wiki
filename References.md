@@ -74,6 +74,7 @@ If you need resources to learn about front-end performance here is the best plac
 
 * [Steve Souders - Don't use import](http://www.stevesouders.com/blog/2009/04/09/dont-use-import/)
 * [Yahoo! Best Practices - Choose <link> over @import](http://developer.yahoo.com/performance/rules.html#csslink)
+* [Google Speed - Avoid CSS @import](https://developers.google.com/speed/docs/best-practices/rtt#AvoidCssImport)
 
 ### 6 - Pense e repense seu Key Selector
 
