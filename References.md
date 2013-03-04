@@ -79,6 +79,7 @@ If you need resources to learn about front-end performance here is the best plac
 ### 6 - Pense e repense seu Key Selector
 
 * [MDN - Writing Efficient CSS](https://developer.mozilla.org/en-US/docs/CSS/Writing_Efficient_CSS)
+* [Steve Souders - Simplifying CSS selectors](http://www.stevesouders.com/blog/2009/06/18/simplifying-css-selectors/)
 
 ## JavaScript
 
