@@ -52,28 +52,32 @@ If you need resources to learn about front-end performance here is the best plac
 
 ## CSS
 
-### Não use seletor universal
+### 1 - Use CSS Sprites
+
+* [Google Speed - CSS Sprites](https://developers.google.com/speed/docs/best-practices/rtt?hl=en#SpriteImages)
+* [Yahoo! Best Practices - Optimize CSS Sprites](http://developer.yahoo.com/performance/rules.html#opt_sprites)
+
+### 2 - Minifique sua folha de estilo
+
+* [Yahoo! Best Practices - Minify JavaScript and CSS](http://developer.yahoo.com/performance/rules.html#minify)
+* [Google Speed - Minify CSS](https://developers.google.com/speed/docs/best-practices/payload?hl=en#MinifyCSS)
+
+### 3 - Combine arquivos CSS
+
+* [Google Speed - Combine CSS](https://developers.google.com/speed/docs/best-practices/rtt#CombineExternalCSS)
+
+### 4 - Não use seletor universal
 
 * [MDN - Writing Efficient CSS](https://developer.mozilla.org/en-US/docs/CSS/Writing_Efficient_CSS)
 
-### Evite usar @import
+### 5 - Prefira <link> do que @import
 
-* [Steve Souders](http://www.stevesouders.com/blog/2009/04/09/dont-use-import/)
-* [Yahoo Developer](http://developer.yahoo.com/performance/rules.html#csslink)
+* [Steve Souders - Don't use import](http://www.stevesouders.com/blog/2009/04/09/dont-use-import/)
+* [Yahoo! Best Practices - Choose <link> over @import](http://developer.yahoo.com/performance/rules.html#csslink)
 
-### Use sprites css
+### 6 - Pense e repense seu Key Selector
 
-* [CSS Sprites](https://developers.google.com/speed/docs/best-practices/rtt?hl=en#SpriteImages)
-
-### Combine CSS externos
-
-* [Combine CSS](https://developers.google.com/speed/docs/best-practices/rtt#CombineExternalCSS)
-
-### Minifique seus arquivos CSS
-
-### Coloque seus styles no <head>
-
-### Pense e repense os key selector
+* [MDN - Writing Efficient CSS](https://developer.mozilla.org/en-US/docs/CSS/Writing_Efficient_CSS)
 
 ## JavaScript
 
