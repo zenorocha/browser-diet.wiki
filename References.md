@@ -52,22 +52,28 @@ If you need resources to learn about front-end performance here is the best plac
 
 ## CSS
 
-### 1 - Não use seletor universal
+### Não use seletor universal
 
 * [MDN - Writing Efficient CSS](https://developer.mozilla.org/en-US/docs/CSS/Writing_Efficient_CSS)
 
-4 - Nuca use @import
+### Evite usar @import
 
 * [Steve Souders](http://www.stevesouders.com/blog/2009/04/09/dont-use-import/)
 * [Yahoo Developer](http://developer.yahoo.com/performance/rules.html#csslink)
 
-5 - CSS Sprite
+### Use sprites css
 
 * [CSS Sprites](https://developers.google.com/speed/docs/best-practices/rtt?hl=en#SpriteImages)
 
-6 - Combine CSS externos
+### Combine CSS externos
 
 * [Combine CSS](https://developers.google.com/speed/docs/best-practices/rtt#CombineExternalCSS)
+
+### Minifique seus arquivos CSS
+
+### Coloque seus styles no <head>
+
+### Pense e repense os key selector
 
 ## JavaScript
 
