@@ -33,27 +33,27 @@ If you need resources to learn about front-end performance here is the best plac
 
 ## HTML
 
-### async & defer
+### 1 - Evite códigos inline
 
-* [Google Speed - HTML5 Performance](http://code.google.com/speed/articles/html5-performance.html)
+* [Yahoo! Best Practices - Make JavaScript and CSS External](http://developer.yahoo.com/performance/rules.html#external)
 
-### Não escale imagens no HTML
+### 2 - Estilos no topo, Scripts no rodapé
+
+* [Google Speed - Move CSS to <head>](https://developers.google.com/speed/docs/pss/MoveCSSToHead)
+* [Yahoo! Best Practices - Put Stylesheets at the Top](http://developer.yahoo.com/performance/rules.html#css_top)
+
+### 3 - Comprima seu HTML
+
+* [Google Speed - Minify HTML](https://developers.google.com/speed/docs/best-practices/payload?hl=pt-BR#MinifyHTML)
+
+### 4 - Não escale imagens direto no código
 
 * [Yahoo! Best Practices - Don't Scale Images in HTML](http://developer.yahoo.com/performance/rules.html#no_scale)
 * [Google Speed - Specify image dimensions](https://developers.google.com/speed/docs/best-practices/rendering?hl=pt-BR#SpecifyImageDimensions)
 
-### Evite códigos inline
+### 5 - Experimente o async & defer
 
-* [Yahoo! Best Practices - Make JavaScript and CSS External](http://developer.yahoo.com/performance/rules.html#external)
-
-### Comprima o HTML
-
-* [Google Speed - Minify HTML](https://developers.google.com/speed/docs/best-practices/payload?hl=pt-BR#MinifyHTML)
-
-### Estilos no topo, Scripts no rodapé
-
-* [Google Speed - Move CSS to <head>](https://developers.google.com/speed/docs/pss/MoveCSSToHead)
-* [Yahoo! Best Practices - Put Stylesheets at the Top](http://developer.yahoo.com/performance/rules.html#css_top)
+* [Google Speed - HTML5 Performance](http://code.google.com/speed/articles/html5-performance.html)
 
 ## CSS
 
