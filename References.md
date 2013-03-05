@@ -52,7 +52,7 @@ If you need resources to learn about front-end performance here is the best plac
 
 ### Estilos no topo, Scripts no rodapé
 
-* qwe
+* [Google Speed - Move CSS to <head>](https://developers.google.com/speed/docs/pss/MoveCSSToHead)
 
 ## CSS
 
