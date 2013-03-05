@@ -33,22 +33,26 @@ If you need resources to learn about front-end performance here is the best plac
 
 ## HTML
 
-30 - async & defer
+### async & defer
 
 * [Google Speed - HTML5 Performance](http://code.google.com/speed/articles/html5-performance.html)
 
-31 - Não escale imagens no HTML
+### Não escale imagens no HTML
 
 * [Yahoo! Best Practices - Don't Scale Images in HTML](http://developer.yahoo.com/performance/rules.html#no_scale)
 * [Google Speed - Specify image dimensions](https://developers.google.com/speed/docs/best-practices/rendering?hl=pt-BR#SpecifyImageDimensions)
 
-32 - Evite códigos inline
+### Evite códigos inline
 
 * [Yahoo! Best Practices - Make JavaScript and CSS External](http://developer.yahoo.com/performance/rules.html#external)
 
-33 - Comprima o HTML
+### Comprima o HTML
 
 * [Google Speed - Minify HTML](https://developers.google.com/speed/docs/best-practices/payload?hl=pt-BR#MinifyHTML)
+
+### Estilos no topo, Scripts no rodapé
+
+* qwe
 
 ## CSS
 
