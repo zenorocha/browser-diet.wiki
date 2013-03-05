@@ -102,6 +102,10 @@ If you need resources to learn about front-end performance here is the best plac
 
 * [Steve Souders - Don't docwrite scripts](http://www.stevesouders.com/blog/2012/04/10/dont-docwrite-scripts/)
 
+### Carregue código de terceiros de forma assíncrona
+
+* [Stoyan Stefanov - Social Button BFFs](http://www.phpied.com/social-button-bffs/)
+
 ## jQuery
 
 ### 1 - Use sempre a última versão do jQuery
