@@ -53,6 +53,7 @@ If you need resources to learn about front-end performance here is the best plac
 ### Estilos no topo, Scripts no rodapé
 
 * [Google Speed - Move CSS to <head>](https://developers.google.com/speed/docs/pss/MoveCSSToHead)
+* [Yahoo! Best Practices - Put Stylesheets at the Top](http://developer.yahoo.com/performance/rules.html#css_top)
 
 ## CSS
 
