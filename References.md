@@ -106,6 +106,14 @@ If you need resources to learn about front-end performance here is the best plac
 * [Front-End Development Guidelines - JavaScript Reflow](http://taitems.github.com/Front-End-Development-Guidelines/#javascriptReflow)
 * [Nettuts - 10 ways to instantly increase your jQuery performance](http://net.tutsplus.com/tutorials/javascript-ajax/10-ways-to-instantly-increase-your-jquery-performance/)
 
+### 5 - Comprima seu script
+
+* [Yahoo! Best Practices - Minify JavaScript and CSS](http://developer.yahoo.com/performance/rules.html#minify)
+
+### 6 - combine vários arquivos js em um só
+
+* [Google Speed - Combine external JS](https://developers.google.com/speed/docs/best-practices/rtt#CombineExternalJS)
+
 ## jQuery
 
 ### 1 - Use sempre a última versão do jQuery
