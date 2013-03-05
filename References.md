@@ -110,7 +110,7 @@ If you need resources to learn about front-end performance here is the best plac
 
 * [Yahoo! Best Practices - Minify JavaScript and CSS](http://developer.yahoo.com/performance/rules.html#minify)
 
-### 6 - combine vários arquivos js em um só
+### 6 - Combine vários arquivos JS em um só
 
 * [Google Speed - Combine external JS](https://developers.google.com/speed/docs/best-practices/rtt#CombineExternalJS)
 
