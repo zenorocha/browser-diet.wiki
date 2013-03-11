@@ -131,7 +131,7 @@ If you need resources to learn about front-end performance here is the best plac
 * [Addy Osmani - jQuery Proven Performance Tips & Tricks - #43](http://addyosmani.com/jqprovenperformance/)
 * [JSPerf - $(this).attr('id') vs this.id](http://jsperf.com/como-perder-peso-this-attr-id-vs-this-id)
 
-## Imagens
+## Images
 
 ### 7 - Use CSS Sprites
 
