@@ -33,55 +33,46 @@ If you need resources to learn about front-end performance here is the best plac
 
 ## HTML
 
-### 1 - Evite códigos inline
+### 27 - Avoid inline code
 
 * [Yahoo! Best Practices - Make JavaScript and CSS External](http://developer.yahoo.com/performance/rules.html#external)
 
-### 2 - Estilos no topo, Scripts no rodapé
+### 26 - Styles up top, Scripts down bottom
 
 * [Google Speed - Move CSS to <head>](https://developers.google.com/speed/docs/pss/MoveCSSToHead)
 * [Yahoo! Best Practices - Put Stylesheets at the Top](http://developer.yahoo.com/performance/rules.html#css_top)
 
-### 3 - Comprima seu HTML
+### 25 - Minify your HTML
 
 * [Google Speed - Minify HTML](https://developers.google.com/speed/docs/best-practices/payload?hl=pt-BR#MinifyHTML)
 
-### 4 - Não escale imagens direto no código
-
-* [Yahoo! Best Practices - Don't Scale Images in HTML](http://developer.yahoo.com/performance/rules.html#no_scale)
-* [Google Speed - Specify image dimensions](https://developers.google.com/speed/docs/best-practices/rendering?hl=pt-BR#SpecifyImageDimensions)
-
-### 5 - Experimente o async & defer
+### 24 - Try out async & defer
 
 * [Google Speed - HTML5 Performance](http://code.google.com/speed/articles/html5-performance.html)
 
 ## CSS
 
-### 1 - Use CSS Sprites
 
-* [Google Speed - CSS Sprites](https://developers.google.com/speed/docs/best-practices/rtt?hl=en#SpriteImages)
-* [Yahoo! Best Practices - Optimize CSS Sprites](http://developer.yahoo.com/performance/rules.html#opt_sprites)
-
-### 2 - Minifique sua folha de estilo
+### 23 - Minify your Stylesheets
 
 * [Yahoo! Best Practices - Minify JavaScript and CSS](http://developer.yahoo.com/performance/rules.html#minify)
 * [Google Speed - Minify CSS](https://developers.google.com/speed/docs/best-practices/payload?hl=en#MinifyCSS)
 
-### 3 - Combine arquivos CSS
+### 22 - Combining multiple CSS files
 
 * [Google Speed - Combine CSS](https://developers.google.com/speed/docs/best-practices/rtt#CombineExternalCSS)
 
-### 4 - Não use seletor universal
+### 21 - Don't use the universal selector
 
 * [MDN - Writing Efficient CSS](https://developer.mozilla.org/en-US/docs/CSS/Writing_Efficient_CSS)
 
-### 5 - Prefira <link> do que @import
+### 20 - Prefer <link> over @import
 
 * [Steve Souders - Don't use import](http://www.stevesouders.com/blog/2009/04/09/dont-use-import/)
 * [Yahoo! Best Practices - Choose <link> over @import](http://developer.yahoo.com/performance/rules.html#csslink)
 * [Google Speed - Avoid CSS @import](https://developers.google.com/speed/docs/best-practices/rtt#AvoidCssImport)
 
-### 6 - Pense e repense seu Key Selector
+### 19 - Think about (and rethink) your Key Selector
 
 * [MDN - Writing Efficient CSS](https://developer.mozilla.org/en-US/docs/CSS/Writing_Efficient_CSS)
 * [Steve Souders - Simplifying CSS selectors](http://www.stevesouders.com/blog/2009/06/18/simplifying-css-selectors/)
@@ -90,52 +81,64 @@ If you need resources to learn about front-end performance here is the best plac
 
 ## JavaScript
 
-### 1 - Carregue código de terceiros de forma assíncrona
+### 18 - Load 3rd party content asynchronously
 
 * [Stoyan Stefanov - Social Button BFFs](http://www.phpied.com/social-button-bffs/)
 
-### 2 - Guarde o tamanho do Array
+### 17 - Cache array lengths
 
 * [Front-End Development Guidelines - JavaScript Loop Cache Array Length](http://taitems.github.com/Front-End-Development-Guidelines/#javascriptLoopCacheArrayLength)
 
-### 3 - Evite document.write
+### 16 - Avoid document.write
 
 * [Steve Souders - Don't docwrite scripts](http://www.stevesouders.com/blog/2012/04/10/dont-docwrite-scripts/)
 
-### 4 - Minimize Repaints e Reflows
+### 15 - Minimize Repaints and Reflows
 
 * [Front-End Development Guidelines - JavaScript Reflow](http://taitems.github.com/Front-End-Development-Guidelines/#javascriptReflow)
 * [Nettuts - 10 ways to instantly increase your jQuery performance](http://net.tutsplus.com/tutorials/javascript-ajax/10-ways-to-instantly-increase-your-jquery-performance/)
 
-### 5 - Comprima seu script
+### 14 - Minify your script
 
 * [Yahoo! Best Practices - Minify JavaScript and CSS](http://developer.yahoo.com/performance/rules.html#minify)
 
-### 6 - Combine vários arquivos JS em um só
+### 13 - Combine multiple JS files into one
 
 * [Google Speed - Combine external JS](https://developers.google.com/speed/docs/best-practices/rtt#CombineExternalJS)
 
 ## jQuery
 
-### 1 - Use sempre a última versão do jQuery
+### 12 - Always use the latest version of jQuery
 
 * [Addy Osmani - jQuery Proven Performance Tips & Tricks - #13](http://addyosmani.com/jqprovenperformance/)
 
-### 2 - Abuse do encadeamento de métodos
-
-* [JSPerf - jQuery Chaining](http://jsperf.com/jquery-chaining/17)
-
-### 3 - Use for ao invés de each
-
-* [JSPerf - jquery.each vs for loop](http://jsperf.com/jquery-each-vs-for-loop/194)
-* [JSFiddle - native loop vs jquery.each](http://jsfiddle.net/martinaglv/NcRsV/)
-
-### 4 - Seletores
+### 11 - Selectors
 
 * [Addy Osmani - jQuery Proven Performance Tips & Tricks - #21](http://addyosmani.com/jqprovenperformance/)
 * [JSPerf - jquery selectors](http://jsperf.com/jquery-selectors-context/2)
 
-### 5 - Não use jQuery...
+### 10 - Take advantage of method chaining
+
+* [JSPerf - jQuery Chaining](http://jsperf.com/jquery-chaining/17)
+
+### 9 - use for instead of each
+
+* [JSPerf - jquery.each vs for loop](http://jsperf.com/jquery-each-vs-for-loop/194)
+* [JSFiddle - native loop vs jquery.each](http://jsfiddle.net/martinaglv/NcRsV/)
+
+### 8 - Don't use jquery...
 
 * [Addy Osmani - jQuery Proven Performance Tips & Tricks - #43](http://addyosmani.com/jqprovenperformance/)
 * [JSPerf - $(this).attr('id') vs this.id](http://jsperf.com/como-perder-peso-this-attr-id-vs-this-id)
+
+## Imagens
+
+### 7 - Use CSS Sprites
+
+* [Google Speed - CSS Sprites](https://developers.google.com/speed/docs/best-practices/rtt?hl=en#SpriteImages)
+* [Yahoo! Best Practices - Optimize CSS Sprites](http://developer.yahoo.com/performance/rules.html#opt_sprites)
+
+### 6 - Don't scale images in markup
+
+* [Yahoo! Best Practices - Don't Scale Images in HTML](http://developer.yahoo.com/performance/rules.html#no_scale)
+* [Google Speed - Specify image dimensions](https://developers.google.com/speed/docs/best-practices/rendering?hl=pt-BR#SpecifyImageDimensions)
