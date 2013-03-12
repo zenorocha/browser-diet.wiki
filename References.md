@@ -33,46 +33,46 @@ If you need resources to learn about front-end performance here is the best plac
 
 ## HTML
 
-### 27 - Avoid inline code
+### 28 - Avoid inline code
 
 * [Yahoo! Best Practices - Make JavaScript and CSS External](http://developer.yahoo.com/performance/rules.html#external)
 
-### 26 - Styles up top, Scripts down bottom
+### 27 - Styles up top, Scripts down bottom
 
 * [Google Speed - Move CSS to <head>](https://developers.google.com/speed/docs/pss/MoveCSSToHead)
 * [Yahoo! Best Practices - Put Stylesheets at the Top](http://developer.yahoo.com/performance/rules.html#css_top)
 
-### 25 - Minify your HTML
+### 26 - Minify your HTML
 
 * [Google Speed - Minify HTML](https://developers.google.com/speed/docs/best-practices/payload?hl=pt-BR#MinifyHTML)
 
-### 24 - Try out async & defer
+### 25 - Try out async & defer
 
 * [Google Speed - HTML5 Performance](http://code.google.com/speed/articles/html5-performance.html)
 
 ## CSS
 
 
-### 23 - Minify your Stylesheets
+### 24 - Minify your Stylesheets
 
 * [Yahoo! Best Practices - Minify JavaScript and CSS](http://developer.yahoo.com/performance/rules.html#minify)
 * [Google Speed - Minify CSS](https://developers.google.com/speed/docs/best-practices/payload?hl=en#MinifyCSS)
 
-### 22 - Combining multiple CSS files
+### 23 - Combining multiple CSS files
 
 * [Google Speed - Combine CSS](https://developers.google.com/speed/docs/best-practices/rtt#CombineExternalCSS)
 
-### 21 - Don't use the universal selector
+### 22 - Don't use the universal selector
 
 * [MDN - Writing Efficient CSS](https://developer.mozilla.org/en-US/docs/CSS/Writing_Efficient_CSS)
 
-### 20 - Prefer <link> over @import
+### 21 - Prefer <link> over @import
 
 * [Steve Souders - Don't use import](http://www.stevesouders.com/blog/2009/04/09/dont-use-import/)
 * [Yahoo! Best Practices - Choose <link> over @import](http://developer.yahoo.com/performance/rules.html#csslink)
 * [Google Speed - Avoid CSS @import](https://developers.google.com/speed/docs/best-practices/rtt#AvoidCssImport)
 
-### 19 - Think about (and rethink) your Key Selector
+### 20 - Think about (and rethink) your Key Selector
 
 * [MDN - Writing Efficient CSS](https://developer.mozilla.org/en-US/docs/CSS/Writing_Efficient_CSS)
 * [Steve Souders - Simplifying CSS selectors](http://www.stevesouders.com/blog/2009/06/18/simplifying-css-selectors/)
@@ -81,62 +81,67 @@ If you need resources to learn about front-end performance here is the best plac
 
 ## JavaScript
 
-### 18 - Load 3rd party content asynchronously
+### 19 - Load 3rd party content asynchronously
 
 * [Stoyan Stefanov - Social Button BFFs](http://www.phpied.com/social-button-bffs/)
 
-### 17 - Cache array lengths
+### 18 - Cache array lengths
 
 * [Front-End Development Guidelines - JavaScript Loop Cache Array Length](http://taitems.github.com/Front-End-Development-Guidelines/#javascriptLoopCacheArrayLength)
 
-### 16 - Avoid document.write
+### 17 - Avoid document.write
 
 * [Steve Souders - Don't docwrite scripts](http://www.stevesouders.com/blog/2012/04/10/dont-docwrite-scripts/)
 
-### 15 - Minimize Repaints and Reflows
+### 16 - Minimize Repaints and Reflows
 
 * [Front-End Development Guidelines - JavaScript Reflow](http://taitems.github.com/Front-End-Development-Guidelines/#javascriptReflow)
 * [Nettuts - 10 ways to instantly increase your jQuery performance](http://net.tutsplus.com/tutorials/javascript-ajax/10-ways-to-instantly-increase-your-jquery-performance/)
 
-### 14 - Minify your script
+### 15 - Minify your script
 
 * [Yahoo! Best Practices - Minify JavaScript and CSS](http://developer.yahoo.com/performance/rules.html#minify)
 
-### 13 - Combine multiple JS files into one
+### 14 - Combine multiple JS files into one
 
 * [Google Speed - Combine external JS](https://developers.google.com/speed/docs/best-practices/rtt#CombineExternalJS)
 
 ## jQuery
 
-### 12 - Always use the latest version of jQuery
+### 13 - Always use the latest version of jQuery
 
 * [Addy Osmani - jQuery Proven Performance Tips & Tricks - #13](http://addyosmani.com/jqprovenperformance/)
 
-### 11 - Selectors
+### 12 - Selectors
 
 * [Addy Osmani - jQuery Proven Performance Tips & Tricks - #21](http://addyosmani.com/jqprovenperformance/)
 * [JSPerf - jquery selectors](http://jsperf.com/jquery-selectors-context/2)
 
-### 10 - Take advantage of method chaining
+### 11 - Take advantage of method chaining
 
 * [JSPerf - jQuery Chaining](http://jsperf.com/jquery-chaining/17)
 
-### 9 - use for instead of each
+### 10 - use for instead of each
 
 * [JSPerf - jquery.each vs for loop](http://jsperf.com/jquery-each-vs-for-loop/194)
 * [JSFiddle - native loop vs jquery.each](http://jsfiddle.net/martinaglv/NcRsV/)
 
-### 8 - Don't use jquery...
+### 9 - Don't use jquery...
 
 * [Addy Osmani - jQuery Proven Performance Tips & Tricks - #43](http://addyosmani.com/jqprovenperformance/)
 * [JSPerf - $(this).attr('id') vs this.id](http://jsperf.com/como-perder-peso-this-attr-id-vs-this-id)
 
 ## Images
 
-### 7 - Use CSS Sprites
+### 8 - Use CSS Sprites
 
 * [Google Speed - CSS Sprites](https://developers.google.com/speed/docs/best-practices/rtt?hl=en#SpriteImages)
 * [Yahoo! Best Practices - Optimize CSS Sprites](http://developer.yahoo.com/performance/rules.html#opt_sprites)
+
+### 7 - Data URI
+
+* [CSS Tricks - Data URIs](http://css-tricks.com/data-uris/)
+* [Google Speed - Mobile](https://developers.google.com/speed/articles/mobile)
 
 ### 6 - Don't scale images in markup
 
