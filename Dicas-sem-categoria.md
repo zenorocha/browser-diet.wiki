@@ -1,2 +1,0 @@
-* GZIP
-* Cookies & Headers
