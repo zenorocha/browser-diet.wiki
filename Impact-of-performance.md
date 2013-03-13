@@ -1,4 +1,7 @@
-The major search engines measured how much web site slowdowns hurt their business metrics:
+Steve Souders once said that:
+http://www.stevesouders.com/blog/2010/05/07/wpo-web-performance-optimization/
+
+> The major search engines measured how much web site slowdowns hurt their business metrics:
 
 * [Bing](http://bing.com/) – A page that was 2 seconds slower resulted in a [4.3% drop in revenue/user](http://en.oreilly.com/velocity2009/public/schedule/detail/8523).
 * [Google](http://www.google.com/) – A 400 millisecond delay caused a [0.59% drop in searches/user](http://en.oreilly.com/velocity2009/public/schedule/detail/8523).
