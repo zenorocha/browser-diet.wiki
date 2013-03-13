@@ -12,4 +12,8 @@ On the faster side, companies from a variety of vertical markets had praise for 
 
 Google, in their ongoing effort to make the Web faster, [blogged](http://googlewebmastercentral.blogspot.com/2010/04/using-site-speed-in-web-search-ranking.html) that “we’ve decided to take site speed into account in our search rankings.” This is yet another way in which improving web performance will have a positive impact on the bottom line.
 
-*Reference: [Steve Souders - Web Performance Optimization](http://www.stevesouders.com/blog/2010/05/07/wpo-web-performance-optimization/)*
+*References:*
+
+* [Steve Souders - Web Performance Optimization](http://www.stevesouders.com/blog/2010/05/07/wpo-web-performance-optimization/)
+* [Cheat Sheet: Everything you wanted to know about web performance but were afraid to ask](http://www.webperformancetoday.com/2010/06/15/everything-you-wanted-to-know-about-web-performance/)
+* [The Psychology of Web Performance](http://www.websiteoptimization.com/speed/tweak/psychology-web-performance/)
