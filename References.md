@@ -36,6 +36,7 @@ If you need resources to learn about front-end performance here is the best plac
 ### 28 - Avoid inline code
 
 * [Yahoo! Best Practices - Make JavaScript and CSS External](http://developer.yahoo.com/performance/rules.html#external)
+* [Perf Calendar - Make your mobile pages render in under one second](http://calendar.perfplanet.com/2012/make-your-mobile-pages-render-in-under-one-second/)
 
 ### 27 - Styles up top, Scripts down bottom
 
