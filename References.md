@@ -34,8 +34,9 @@ If you need resources to learn about web performance optimization here is the be
 
 ### 23 - Styles up top, Scripts down bottom
 
-* [Google Speed - Move CSS to <head>](https://developers.google.com/speed/docs/pss/MoveCSSToHead)
+* [Google Speed - Move CSS to head](https://developers.google.com/speed/docs/pss/MoveCSSToHead)
 * [Yahoo! Best Practices - Put Stylesheets at the Top](http://developer.yahoo.com/performance/rules.html#css_top)
+* [Google Speed - Put styles before scripts](https://developers.google.com/speed/docs/best-practices/rtt#PutStylesBeforeScripts)
 
 ### 22 - Minify your HTML
 
