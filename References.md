@@ -25,12 +25,6 @@ If you need resources to learn about front-end performance here is the best plac
 * [Ilya Grigorik](http://www.igvita.com/)
 * [Marcel Duran](https://github.com/marcelduran)
 
-### Tools
-
-* [YSlow](http://yslow.org/)
-* [PageSpeed](https://developers.google.com/speed/pagespeed/)
-* [WebPageTest](http://www.webpagetest.org/)
-
 ## HTML
 
 ### 24 - Avoid inline/embedded code
