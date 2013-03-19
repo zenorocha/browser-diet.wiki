@@ -15,85 +15,85 @@ If you need tools for web performance optimization here is the best place to fin
 
 ## HTML
 
-### 24 - Avoid inline/embedded code
+### Avoid inline/embedded code
 
 * [Assetgraph-builder](https://github.com/One-com/assetgraph-builder)
 
-### 23 - Styles up top, Scripts down bottom
+### Styles up top, Scripts down bottom
 
 None.
 
-### 22 - Minify your HTML
+### Minify your HTML
 
 * [HTML Compressor](https://code.google.com/p/htmlcompressor/). Also available as a Grunt plugin: [grunt-htmlcompressor](https://github.com/jney/grunt-htmlcompressor)
 * [HTML Minifier](http://kangax.github.com/html-minifier/). Also available as a Grunt plugin: [grunt-contrib-htmlmin](https://github.com/gruntjs/grunt-contrib-htmlmin)
 * [Django HTMLmin](https://github.com/cobrateam/django-htmlmin)
 
-### 21 - Try out async
+### Try out async
 
 None.
 
 ## CSS
 
-### 20 - Minify your Stylesheets
+### Minify your Stylesheets
 
 * [YUI Compressor](http://developer.yahoo.com/yui/compressor/)
 * [CSS Minifier](http://www.cssminifier.com/)
 * [cssmin.js](http://www.phpied.com/cssmin-js/)
 
-### 19 - Combining multiple CSS files
+### Combining multiple CSS files
 
 * [grunt-contrib-concat](https://npmjs.org/package/grunt-contrib-concat)
 
-### 18 - Prefer <link> over @import
+### Prefer <link> over @import
 
 None.
 
 ## JavaScript
 
-### 17 - Load 3rd party content asynchronously
+### Load 3rd party content asynchronously
 
 None.
 
-### 16 - Cache array lengths
+### Cache array lengths
 
 None.
 
-### 15 - Avoid document.write
+### Avoid document.write
 
 None.
 
-### 14 - Minimize Repaints and Reflows
+### Minimize Repaints and Reflows
 
 None.
 
-### 13 - Minify your script
+### Minify your script
 
 * [YUI Compressor](http://developer.yahoo.com/yui/compressor/)
 * [Google Closure Compiler](http://code.google.com/closure/compiler/)
 * [UglifyJS](https://github.com/mishoo/UglifyJS)
 
-### 12 - Combine multiple JS files into one
+### Combine multiple JS files into one
 
 * [grunt-contrib-concat](https://npmjs.org/package/grunt-contrib-concat)
 
 ## jQuery
 
-### 11 - Always use the latest version of jQuery
+### Always use the latest version of jQuery
 
 None.
 
-### 10 - use for instead of each
+### Use for instead of each
 
 None.
 
-### 9 - Don't use jquery...
+### Don't use jquery...
 
 None.
 
 ## Images
 
-### 8 - Use CSS Sprites
+### Use CSS Sprites
 
 * [SpritePad](http://wearekiss.com/spritepad)
 * [Compass Sprite Generator](http://compass-style.org/help/tutorials/spriting/)
@@ -102,17 +102,17 @@ None.
 * [glue](https://github.com/jorgebastida/glue)
 * [Texture Packer](http://www.codeandweb.com/texturepacker)
 
-### 7 - Data URI
+### Data URI
 
 * [mod_pagespeed](https://developers.google.com/speed/docs/mod_pagespeed/filter-image-optimize)
 * [data: URI Generator](http://dopiaza.org/tools/datauri/index.php)
 * [data-uri.js](https://github.com/heldr/datauri)
 
-### 6 - Don't rescale images in markup
+### Don't rescale images in markup
 
 None.
 
-### 5 - Optimize your images
+### Optimize your images
 
 Online tools:
 
@@ -136,10 +136,10 @@ Commandline tools:
 
 ## Server
 
-### 4 - Enable smart caching
+### Enable smart caching
 
 None.
 
-### 3 - GZIP
+### GZIP
 
 None.
