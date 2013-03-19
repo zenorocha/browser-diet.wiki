@@ -2,11 +2,16 @@
 
 If you need tools to improve front-end performance here is the best place.
 
-## General
+## Diagnostic
 
 * [YSlow](http://yslow.org/)
 * [PageSpeed](https://developers.google.com/speed/pagespeed/)
 * [WebPageTest](http://www.webpagetest.org/)
+
+## Automation
+
+* [Grunt](http://gruntjs.com/)
+* [mod_pagespeed](https://developers.google.com/speed/pagespeed/mod)
 
 ## HTML
 
@@ -26,105 +31,115 @@ None.
 
 ### 21 - Try out async
 
-* [Google Speed - HTML5 Performance](http://code.google.com/speed/articles/html5-performance.html)
+None.
 
 ## CSS
 
 ### 20 - Minify your Stylesheets
 
-* [Yahoo! Best Practices - Minify JavaScript and CSS](http://developer.yahoo.com/performance/rules.html#minify)
-* [Google Speed - Minify CSS](https://developers.google.com/speed/docs/best-practices/payload?hl=en#MinifyCSS)
+* [YUI Compressor](http://developer.yahoo.com/yui/compressor/)
+* [CSS Minifier](http://www.cssminifier.com/)
+* [cssmin.js](http://www.phpied.com/cssmin-js/)
 
 ### 19 - Combining multiple CSS files
 
-* [Google Speed - Combine CSS](https://developers.google.com/speed/docs/best-practices/rtt#CombineExternalCSS)
+* [grunt-contrib-concat](https://npmjs.org/package/grunt-contrib-concat)
 
 ### 18 - Prefer <link> over @import
 
-* [Steve Souders - Don't use import](http://www.stevesouders.com/blog/2009/04/09/dont-use-import/)
-* [Yahoo! Best Practices - Choose <link> over @import](http://developer.yahoo.com/performance/rules.html#csslink)
-* [Google Speed - Avoid CSS @import](https://developers.google.com/speed/docs/best-practices/rtt#AvoidCssImport)
+None.
 
 ## JavaScript
 
 ### 17 - Load 3rd party content asynchronously
 
-* [Stoyan Stefanov - Social Button BFFs](http://www.phpied.com/social-button-bffs/)
+None.
 
 ### 16 - Cache array lengths
 
-* [Front-End Development Guidelines - JavaScript Loop Cache Array Length](http://taitems.github.com/Front-End-Development-Guidelines/#javascriptLoopCacheArrayLength)
+None.
 
 ### 15 - Avoid document.write
 
-* [Steve Souders - Don't docwrite scripts](http://www.stevesouders.com/blog/2012/04/10/dont-docwrite-scripts/)
+None.
 
 ### 14 - Minimize Repaints and Reflows
 
-* [Front-End Development Guidelines - JavaScript Reflow](http://taitems.github.com/Front-End-Development-Guidelines/#javascriptReflow)
-* [Nettuts - 10 ways to instantly increase your jQuery performance](http://net.tutsplus.com/tutorials/javascript-ajax/10-ways-to-instantly-increase-your-jquery-performance/)
+None.
 
 ### 13 - Minify your script
 
-* [Yahoo! Best Practices - Minify JavaScript and CSS](http://developer.yahoo.com/performance/rules.html#minify)
+* [YUI Compressor](http://developer.yahoo.com/yui/compressor/)
+* [Google Closure Compiler](http://code.google.com/closure/compiler/)
+* [UglifyJS](https://github.com/mishoo/UglifyJS)
 
 ### 12 - Combine multiple JS files into one
 
-* [Google Speed - Combine external JS](https://developers.google.com/speed/docs/best-practices/rtt#CombineExternalJS)
+* [grunt-contrib-concat](https://npmjs.org/package/grunt-contrib-concat)
 
 ## jQuery
 
 ### 11 - Always use the latest version of jQuery
 
-* [Addy Osmani - jQuery Proven Performance Tips & Tricks - #13](http://addyosmani.com/jqprovenperformance/)
+None.
 
 ### 10 - use for instead of each
 
-* [JSPerf - jquery.each vs for loop](http://jsperf.com/jquery-each-vs-for-loop/194)
-* [JSFiddle - native loop vs jquery.each](http://jsfiddle.net/martinaglv/NcRsV/)
+None.
 
 ### 9 - Don't use jquery...
 
-* [Addy Osmani - jQuery Proven Performance Tips & Tricks - #43](http://addyosmani.com/jqprovenperformance/)
-* [JSPerf - $(this).attr('id') vs this.id](http://jsperf.com/como-perder-peso-this-attr-id-vs-this-id)
+None.
 
 ## Images
 
 ### 8 - Use CSS Sprites
 
-* [Google Speed - CSS Sprites](https://developers.google.com/speed/docs/best-practices/rtt?hl=en#SpriteImages)
-* [Yahoo! Best Practices - Optimize CSS Sprites](http://developer.yahoo.com/performance/rules.html#opt_sprites)
-* Sprite Tools:
-    * [Texture Packer](http://www.codeandweb.com/texturepacker)
-    * [SpritePad](http://wearekiss.com/spritepad)
-    * [Compass](http://compass-style.org/help/tutorials/spriting/)
-    * [SpriteMe](http://www.spriteme.org/)
-    * [Sprite Cow](http://www.spritecow.com/)
-    * [glue](https://github.com/jorgebastida/glue)
+* [SpritePad](http://wearekiss.com/spritepad)
+* [Compass Sprite Generator](http://compass-style.org/help/tutorials/spriting/)
+* [SpriteMe](http://www.spriteme.org/)
+* [Sprite Cow](http://www.spritecow.com/)
+* [glue](https://github.com/jorgebastida/glue)
+* [Texture Packer](http://www.codeandweb.com/texturepacker)
 
 ### 7 - Data URI
 
-* [CSS Tricks - Data URIs](http://css-tricks.com/data-uris/)
-* [Google Speed - Mobile](https://developers.google.com/speed/articles/mobile)
+* [mod_pagespeed](https://developers.google.com/speed/docs/mod_pagespeed/filter-image-optimize)
+* [data: URI Generator](http://dopiaza.org/tools/datauri/index.php)
+* [data-uri.js](https://github.com/heldr/datauri)
 
 ### 6 - Don't rescale images in markup
 
-* [Yahoo! Best Practices - Don't Scale Images in HTML](http://developer.yahoo.com/performance/rules.html#no_scale)
-* [Google Speed - Specify image dimensions](https://developers.google.com/speed/docs/best-practices/rendering?hl=pt-BR#SpecifyImageDimensions)
+None.
 
 ### 5 - Optimize your images
 
-* [Yahoo! Best Practices - Optimize images](http://developer.yahoo.com/performance/rules.html#opt_images)
-* [Google Speed - Optimize images](https://developers.google.com/speed/docs/best-practices/payload?hl=pt-BR#CompressImages)
+Online tools:
+
+* [Kraken.io](http://kraken.io)
+* [Smush.it](http://www.smushit.com)
+* [TinyPNG](http://tinypng.org/)
+* [JPEGmini](http://jpegmini.com/).*
+
+Desktop tools:
+
+* [ImageOptim](http://imageoptim.com/) (Mac)
+* [RIOT](http://luci.criosweb.ro/riot/download/) (Windows)
+* [ImageAlpha](http://pngmini.com/) (Mac)
+
+Commandline tools:
+
+* pngout
+* jpegtran
+* gifsicle
+* imgopt
 
 ## Server
 
 ### 4 - Enable smart caching
 
-* [Yahoo! Best Practices - Add Expires or Cache-Control headers](http://developer.yahoo.com/performance/rules.html#expires)
-* [Google Speed - Caching](https://developers.google.com/speed/docs/best-practices/caching?hl=pt-BR)
+None.
 
 ### 3 - GZIP
 
-* [Yahoo! Best Practices - Gzip components](http://developer.yahoo.com/performance/rules.html#gzip)
-* [Google Speed - Enable compression](https://developers.google.com/speed/docs/best-practices/payload?hl=pt-BR#GzipCompression)
+None.
