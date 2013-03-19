@@ -12,17 +12,17 @@ If you need tools to improve front-end performance here is the best place.
 
 ### 24 - Avoid inline/embedded code
 
-* [Yahoo! Best Practices - Make JavaScript and CSS External](http://developer.yahoo.com/performance/rules.html#external)
-* [Perf Calendar - Make your mobile pages render in under one second](http://calendar.perfplanet.com/2012/make-your-mobile-pages-render-in-under-one-second/)
+* [Assetgraph-builder](https://github.com/One-com/assetgraph-builder)
 
 ### 23 - Styles up top, Scripts down bottom
 
-* [Google Speed - Move CSS to <head>](https://developers.google.com/speed/docs/pss/MoveCSSToHead)
-* [Yahoo! Best Practices - Put Stylesheets at the Top](http://developer.yahoo.com/performance/rules.html#css_top)
+None.
 
 ### 22 - Minify your HTML
 
-* [Google Speed - Minify HTML](https://developers.google.com/speed/docs/best-practices/payload?hl=pt-BR#MinifyHTML)
+* [HTML Compressor](https://code.google.com/p/htmlcompressor/). Also available as a Grunt plugin: [grunt-htmlcompressor](https://github.com/jney/grunt-htmlcompressor)
+* [HTML Minifier](http://kangax.github.com/html-minifier/). Also available as a Grunt plugin: [grunt-contrib-htmlmin](https://github.com/gruntjs/grunt-contrib-htmlmin)
+* [Django HTMLmin](https://github.com/cobrateam/django-htmlmin)
 
 ### 21 - Try out async
 
