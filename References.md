@@ -1,6 +1,6 @@
 # References
 
-If you need resources to learn about front-end performance here is the best place.
+If you need resources to learn about web performance optimization here is the best place.
 
 ## General
 
