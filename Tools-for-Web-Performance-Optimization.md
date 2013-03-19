@@ -1,4 +1,4 @@
-# Tools - Web Performance Optimization
+# Tools for Web Performance Optimization
 
 If you need tools to improve front-end performance here is the best place.
 
