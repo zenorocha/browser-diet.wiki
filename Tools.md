@@ -101,6 +101,7 @@ None.
 * [Sprite Cow](http://www.spritecow.com/)
 * [glue](https://github.com/jorgebastida/glue)
 * [Texture Packer](http://www.codeandweb.com/texturepacker)
+* [Stitches](http://draeton.github.com/stitches/)
 
 ### Data URI
 
