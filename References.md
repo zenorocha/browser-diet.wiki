@@ -138,6 +138,13 @@ If you need resources to learn about front-end performance here is the best plac
 
 * [Google Speed - CSS Sprites](https://developers.google.com/speed/docs/best-practices/rtt?hl=en#SpriteImages)
 * [Yahoo! Best Practices - Optimize CSS Sprites](http://developer.yahoo.com/performance/rules.html#opt_sprites)
+* Sprite Tools:
+    * [Texture Packer](http://www.codeandweb.com/texturepacker)
+    * [SpritePad](http://wearekiss.com/spritepad)
+    * [Compass](http://compass-style.org/help/tutorials/spriting/)
+    * [SpriteMe](http://www.spriteme.org/)
+    * [Sprite Cow](http://www.spritecow.com/)
+    * [glue](https://github.com/jorgebastida/glue)
 
 ### 7 - Data URI
 
