@@ -33,94 +33,73 @@ If you need resources to learn about front-end performance here is the best plac
 
 ## HTML
 
-### 28 - Avoid inline code
+### 24 - Avoid inline/embedded code
 
 * [Yahoo! Best Practices - Make JavaScript and CSS External](http://developer.yahoo.com/performance/rules.html#external)
 * [Perf Calendar - Make your mobile pages render in under one second](http://calendar.perfplanet.com/2012/make-your-mobile-pages-render-in-under-one-second/)
 
-### 27 - Styles up top, Scripts down bottom
+### 23 - Styles up top, Scripts down bottom
 
 * [Google Speed - Move CSS to <head>](https://developers.google.com/speed/docs/pss/MoveCSSToHead)
 * [Yahoo! Best Practices - Put Stylesheets at the Top](http://developer.yahoo.com/performance/rules.html#css_top)
 
-### 26 - Minify your HTML
+### 22 - Minify your HTML
 
 * [Google Speed - Minify HTML](https://developers.google.com/speed/docs/best-practices/payload?hl=pt-BR#MinifyHTML)
 
-### 25 - Try out async & defer
+### 21 - Try out async
 
 * [Google Speed - HTML5 Performance](http://code.google.com/speed/articles/html5-performance.html)
 
 ## CSS
 
-
-### 24 - Minify your Stylesheets
+### 20 - Minify your Stylesheets
 
 * [Yahoo! Best Practices - Minify JavaScript and CSS](http://developer.yahoo.com/performance/rules.html#minify)
 * [Google Speed - Minify CSS](https://developers.google.com/speed/docs/best-practices/payload?hl=en#MinifyCSS)
 
-### 23 - Combining multiple CSS files
+### 19 - Combining multiple CSS files
 
 * [Google Speed - Combine CSS](https://developers.google.com/speed/docs/best-practices/rtt#CombineExternalCSS)
 
-### 22 - Don't use the universal selector
-
-* [MDN - Writing Efficient CSS](https://developer.mozilla.org/en-US/docs/CSS/Writing_Efficient_CSS)
-
-### 21 - Prefer <link> over @import
+### 18 - Prefer <link> over @import
 
 * [Steve Souders - Don't use import](http://www.stevesouders.com/blog/2009/04/09/dont-use-import/)
 * [Yahoo! Best Practices - Choose <link> over @import](http://developer.yahoo.com/performance/rules.html#csslink)
 * [Google Speed - Avoid CSS @import](https://developers.google.com/speed/docs/best-practices/rtt#AvoidCssImport)
 
-### 20 - Think about (and rethink) your Key Selector
-
-* [MDN - Writing Efficient CSS](https://developer.mozilla.org/en-US/docs/CSS/Writing_Efficient_CSS)
-* [Steve Souders - Simplifying CSS selectors](http://www.stevesouders.com/blog/2009/06/18/simplifying-css-selectors/)
-* [CSS Wizardry - Writing efficient CSS selectors](http://csswizardry.com/2011/09/writing-efficient-css-selectors/)
-* [CSS Tricks - Efficiently Rendering CSS](http://css-tricks.com/efficiently-rendering-css/)
-
 ## JavaScript
 
-### 19 - Load 3rd party content asynchronously
+### 17 - Load 3rd party content asynchronously
 
 * [Stoyan Stefanov - Social Button BFFs](http://www.phpied.com/social-button-bffs/)
 
-### 18 - Cache array lengths
+### 16 - Cache array lengths
 
 * [Front-End Development Guidelines - JavaScript Loop Cache Array Length](http://taitems.github.com/Front-End-Development-Guidelines/#javascriptLoopCacheArrayLength)
 
-### 17 - Avoid document.write
+### 15 - Avoid document.write
 
 * [Steve Souders - Don't docwrite scripts](http://www.stevesouders.com/blog/2012/04/10/dont-docwrite-scripts/)
 
-### 16 - Minimize Repaints and Reflows
+### 14 - Minimize Repaints and Reflows
 
 * [Front-End Development Guidelines - JavaScript Reflow](http://taitems.github.com/Front-End-Development-Guidelines/#javascriptReflow)
 * [Nettuts - 10 ways to instantly increase your jQuery performance](http://net.tutsplus.com/tutorials/javascript-ajax/10-ways-to-instantly-increase-your-jquery-performance/)
 
-### 15 - Minify your script
+### 13 - Minify your script
 
 * [Yahoo! Best Practices - Minify JavaScript and CSS](http://developer.yahoo.com/performance/rules.html#minify)
 
-### 14 - Combine multiple JS files into one
+### 12 - Combine multiple JS files into one
 
 * [Google Speed - Combine external JS](https://developers.google.com/speed/docs/best-practices/rtt#CombineExternalJS)
 
 ## jQuery
 
-### 13 - Always use the latest version of jQuery
+### 11 - Always use the latest version of jQuery
 
 * [Addy Osmani - jQuery Proven Performance Tips & Tricks - #13](http://addyosmani.com/jqprovenperformance/)
-
-### 12 - Selectors
-
-* [Addy Osmani - jQuery Proven Performance Tips & Tricks - #21](http://addyosmani.com/jqprovenperformance/)
-* [JSPerf - jquery selectors](http://jsperf.com/jquery-selectors-context/2)
-
-### 11 - Take advantage of method chaining
-
-* [JSPerf - jQuery Chaining](http://jsperf.com/jquery-chaining/17)
 
 ### 10 - use for instead of each
 
@@ -151,7 +130,7 @@ If you need resources to learn about front-end performance here is the best plac
 * [CSS Tricks - Data URIs](http://css-tricks.com/data-uris/)
 * [Google Speed - Mobile](https://developers.google.com/speed/articles/mobile)
 
-### 6 - Don't scale images in markup
+### 6 - Don't rescale images in markup
 
 * [Yahoo! Best Practices - Don't Scale Images in HTML](http://developer.yahoo.com/performance/rules.html#no_scale)
 * [Google Speed - Specify image dimensions](https://developers.google.com/speed/docs/best-practices/rendering?hl=pt-BR#SpecifyImageDimensions)
