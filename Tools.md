@@ -1,6 +1,6 @@
-# Tools for Web Performance Optimization
+# Tools
 
-If you need tools to improve front-end performance here is the best place.
+If you need tools for web performance optimization here is the best place to find it.
 
 ## Diagnostic
 
