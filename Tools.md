@@ -7,6 +7,7 @@ If you need tools for web performance optimization here is the best place to fin
 * [YSlow](http://yslow.org/)
 * [PageSpeed](https://developers.google.com/speed/pagespeed/)
 * [WebPageTest](http://www.webpagetest.org/)
+* [DOM Monster](http://mir.aculo.us/dom-monster/)
 
 ## Automation
 
