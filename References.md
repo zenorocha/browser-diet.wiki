@@ -68,6 +68,7 @@ If you need resources to learn about web performance optimization here is the be
 ### Load 3rd party content asynchronously
 
 * [Stoyan Stefanov - Social Button BFFs](http://www.phpied.com/social-button-bffs/)
+* [Socialite.js - David Bushell](http://socialitejs.com/)
 
 ### Cache array lengths
 
