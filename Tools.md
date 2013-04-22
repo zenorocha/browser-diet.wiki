@@ -110,6 +110,7 @@ None.
 * [mod_pagespeed](https://developers.google.com/speed/docs/mod_pagespeed/filter-image-optimize)
 * [data: URI Generator](http://dopiaza.org/tools/datauri/index.php)
 * [data-uri.js](https://github.com/heldr/datauri)
+* [dataurl bash function (line 51)](https://github.com/mathiasbynens/dotfiles/blob/master/.functions)
 
 ### Don't rescale images in markup
 
