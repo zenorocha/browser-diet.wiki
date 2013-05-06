@@ -80,6 +80,7 @@ None.
 ### Combine multiple JS files into one
 
 * [grunt-contrib-concat](https://npmjs.org/package/grunt-contrib-concat)
+* [borschik](http://bem.info/articles/borschik/)
 
 ## jQuery
 
