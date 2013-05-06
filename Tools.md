@@ -42,10 +42,12 @@ None.
 * [YUI Compressor](http://developer.yahoo.com/yui/compressor/)
 * [CSS Minifier](http://www.cssminifier.com/)
 * [cssmin.js](http://www.phpied.com/cssmin-js/)
+* [CSSO](http://bem.info/tools/csso/)
 
 ### Combining multiple CSS files
 
 * [grunt-contrib-concat](https://npmjs.org/package/grunt-contrib-concat)
+* [borschik](http://bem.info/articles/borschik/)
 
 ### Prefer <link> over @import
 
@@ -138,6 +140,11 @@ Commandline tools:
 * jpegtran
 * gifsicle
 * imgopt
+
+### Optimize your SVG
+
+Commandline tools:
+* [SVGO](https://github.com/svg/svgo)
 
 ## Server
 
