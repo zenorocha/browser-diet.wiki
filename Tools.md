@@ -1,5 +1,3 @@
-# Tools
-
 If you need tools for web performance optimization here is the best place to find it.
 
 ## Diagnostic
@@ -137,6 +135,7 @@ Desktop tools:
 
 Commandline tools:
 
+* [ImageOptim CLI](http://jamiemason.github.io/ImageOptim-CLI/)
 * pngout
 * jpegtran
 * gifsicle
