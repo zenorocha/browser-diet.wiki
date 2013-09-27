@@ -106,6 +106,7 @@ None.
 * [glue](https://github.com/jorgebastida/glue)
 * [Texture Packer](http://www.codeandweb.com/texturepacker)
 * [Stitches](http://draeton.github.com/stitches/)
+* [Instant Sprite](http://instantsprite.com/)
 
 ### Data URI
 
