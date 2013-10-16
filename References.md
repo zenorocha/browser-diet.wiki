@@ -1,5 +1,3 @@
-# References
-
 If you need resources to learn about web performance optimization here is the best place.
 
 ## General
