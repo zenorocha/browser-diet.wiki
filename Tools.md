@@ -114,6 +114,7 @@ None.
 * [data: URI Generator](http://dopiaza.org/tools/datauri/index.php)
 * [data-uri.js](https://github.com/heldr/datauri)
 * [dataurl bash function (line 51)](https://github.com/mathiasbynens/dotfiles/blob/master/.functions)
+* [PHF: Portable Hypertext Format](http://www.greywyvern.com/code/php/phf-demo)
 
 ### Don't rescale images in markup
 
