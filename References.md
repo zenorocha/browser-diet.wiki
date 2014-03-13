@@ -102,6 +102,9 @@ If you need resources to learn about web performance optimization here is the be
 
 ### Don't use jquery...
 
+* [YouMightNotNeedjQuery.com](http://youmightnotneedjquery.com) - replacement snippets down to IE8
+* [Krasimir Tsonev - Mastering the DOM access](http://krasimirtsonev.com/blog/article/Mastering-the-DOM-access-JavaScript-set-get-value) - 100 line class for managing DOM elements without jQuery
+* [Hemanth.HM - Power of Vanilla JS](http://h3manth.com/new/blog/2013/power-of-vanilla-js/)
 * [Addy Osmani - jQuery Proven Performance Tips & Tricks - #43](http://addyosmani.com/jqprovenperformance/)
 * [JSPerf - $(this).attr('id') vs this.id](http://jsperf.com/como-perder-peso-this-attr-id-vs-this-id)
 
