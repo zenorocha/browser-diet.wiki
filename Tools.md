@@ -135,6 +135,7 @@ Desktop tools:
 * [RIOT](http://luci.criosweb.ro/riot/download/) (Windows)
 * [ImageAlpha](http://pngmini.com/) (Mac)
 * [JPEGMini](http://jpegmini.com/) (Mac, iOS, soon Windows)
+* [Trimage](http://trimage.org/) (Linux)
 
 Commandline tools:
 
