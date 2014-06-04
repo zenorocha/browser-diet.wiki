@@ -81,6 +81,11 @@ If you need resources to learn about web performance optimization here is the be
 * [Front-End Development Guidelines - JavaScript Reflow](http://taitems.github.com/Front-End-Development-Guidelines/#javascriptReflow)
 * [Nettuts - 10 ways to instantly increase your jQuery performance](http://net.tutsplus.com/tutorials/javascript-ajax/10-ways-to-instantly-increase-your-jquery-performance/)
 
+### Avoid unnecessary DOM manipulations
+
+* [Speeding up JavaScript: Working with the DOM](https://developers.google.com/speed/articles/javascript-dom)
+* [DOM DocumentFragments](http://ejohn.org/blog/dom-documentfragments/)
+
 ### Minify your script
 
 * [Yahoo! Best Practices - Minify JavaScript and CSS](http://developer.yahoo.com/performance/rules.html#minify)
