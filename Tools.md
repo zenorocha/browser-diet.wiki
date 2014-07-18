@@ -47,6 +47,7 @@ None.
 
 * [grunt-contrib-concat](https://npmjs.org/package/grunt-contrib-concat)
 * [borschik](http://bem.info/articles/borschik/)
+* [minify](https://code.google.com/p/minify/)
 
 ### Prefer <link> over @import
 
@@ -80,6 +81,7 @@ None.
 
 * [grunt-contrib-concat](https://npmjs.org/package/grunt-contrib-concat)
 * [borschik](http://bem.info/articles/borschik/)
+* [minify](https://code.google.com/p/minify/)
 
 ## jQuery
 
