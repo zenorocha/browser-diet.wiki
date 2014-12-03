@@ -40,10 +40,6 @@ If you need resources to learn about web performance optimization here is the be
 
 * [Google Speed - Minify HTML](https://developers.google.com/speed/docs/best-practices/payload?hl=pt-BR#MinifyHTML)
 
-### Try out async
-
-* [Google Speed - HTML5 Performance](http://code.google.com/speed/articles/html5-performance.html)
-
 ## CSS
 
 ### Minify your Stylesheets
