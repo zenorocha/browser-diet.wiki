@@ -7,6 +7,7 @@ If you need tools for web performance optimization here is the best place to fin
 * [WebPageTest](http://www.webpagetest.org/)
 * [DOM Monster](http://mir.aculo.us/dom-monster/)
 * [SpeedCurve](http://speedcurve.com/)
+* [DareBoost](https://www.dareboost.com/)
 
 ## Automation
 
