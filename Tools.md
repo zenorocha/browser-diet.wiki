@@ -143,6 +143,7 @@ Desktop tools:
 Commandline tools:
 
 * [ImageOptim CLI](http://jamiemason.github.io/ImageOptim-CLI/)
+* optipng
 * pngout
 * jpegtran
 * gifsicle
