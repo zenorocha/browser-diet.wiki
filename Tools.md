@@ -30,6 +30,7 @@ None.
 * [HTML Compressor](https://code.google.com/p/htmlcompressor/). Also available as a Grunt plugin: [grunt-htmlcompressor](https://github.com/jney/grunt-htmlcompressor)
 * [HTML Minifier](http://kangax.github.com/html-minifier/). Also available as a Grunt plugin: [grunt-contrib-htmlmin](https://github.com/gruntjs/grunt-contrib-htmlmin)
 * [Django HTMLmin](https://github.com/cobrateam/django-htmlmin)
+* [grunt-contrib-htmlmin](https://github.com/gruntjs/grunt-contrib-htmlmin)
 
 ### Try out async
 
@@ -43,6 +44,7 @@ None.
 * [CSS Minifier](http://www.cssminifier.com/)
 * [cssmin.js](http://www.phpied.com/cssmin-js/)
 * [CSSO](http://bem.info/tools/csso/)
+* [grunt-contrib-cssmin](https://github.com/gruntjs/grunt-contrib-cssmin)
 
 ### Combining multiple CSS files
 
@@ -77,6 +79,7 @@ None.
 * [YUI Compressor](http://developer.yahoo.com/yui/compressor/)
 * [Google Closure Compiler](http://code.google.com/closure/compiler/)
 * [UglifyJS](https://github.com/mishoo/UglifyJS)
+* [grunt-contrib-uglify](https://github.com/gruntjs/grunt-contrib-uglify)
 
 ### Combine multiple JS files into one
 
