@@ -134,6 +134,7 @@ Online tools:
 * [Smush.it](http://www.smushit.com)
 * [TinyPNG](http://tinypng.org/)
 * [JPEGmini](http://jpegmini.com/).*
+* [Compressor.io](https://compressor.io/)
 
 Desktop tools:
 
