@@ -10,7 +10,7 @@ If you need resources to learn about web performance optimization here is the be
 ### Web
 
 * [Yahoo! Best Practices](http://developer.yahoo.com/performance/rules.html)
-* [Google Speed](https://developers.google.com/speed/pagespeed/?hl=pt-BR)
+* [Google Speed](https://developers.google.com/speed/pagespeed/)
 * [14 Rules for Faster-Loading Web Sites](http://stevesouders.com/hpws/rules.php)
 * [FrontEnd Development Guidelines](http://taitems.github.com/Front-End-Development-Guidelines/)
 * [Front-end performance for web designers and front-end developers](http://csswizardry.com/2013/01/front-end-performance-for-web-designers-and-front-end-developers/)
@@ -38,7 +38,7 @@ If you need resources to learn about web performance optimization here is the be
 
 ### Minify your HTML
 
-* [Google Speed - Minify HTML](https://developers.google.com/speed/docs/best-practices/payload?hl=pt-BR#MinifyHTML)
+* [Google Speed - Minify HTML](https://developers.google.com/speed/docs/best-practices/payload#MinifyHTML)
 
 ## CSS
 
@@ -124,21 +124,21 @@ If you need resources to learn about web performance optimization here is the be
 ### Don't rescale images in markup
 
 * [Yahoo! Best Practices - Don't Scale Images in HTML](http://developer.yahoo.com/performance/rules.html#no_scale)
-* [Google Speed - Specify image dimensions](https://developers.google.com/speed/docs/best-practices/rendering?hl=pt-BR#SpecifyImageDimensions)
+* [Google Speed - Specify image dimensions](https://developers.google.com/speed/docs/best-practices/rendering#SpecifyImageDimensions)
 
 ### Optimize your images
 
 * [Yahoo! Best Practices - Optimize images](http://developer.yahoo.com/performance/rules.html#opt_images)
-* [Google Speed - Optimize images](https://developers.google.com/speed/docs/best-practices/payload?hl=pt-BR#CompressImages)
+* [Google Speed - Optimize images](https://developers.google.com/speed/docs/best-practices/payload#CompressImages)
 
 ## Server
 
 ### Enable smart caching
 
 * [Yahoo! Best Practices - Add Expires or Cache-Control headers](http://developer.yahoo.com/performance/rules.html#expires)
-* [Google Speed - Caching](https://developers.google.com/speed/docs/best-practices/caching?hl=pt-BR)
+* [Google Speed - Caching](https://developers.google.com/speed/docs/best-practices/caching)
 
 ### GZIP
 
 * [Yahoo! Best Practices - Gzip components](http://developer.yahoo.com/performance/rules.html#gzip)
-* [Google Speed - Enable compression](https://developers.google.com/speed/docs/best-practices/payload?hl=pt-BR#GzipCompression)
+* [Google Speed - Enable compression](https://developers.google.com/speed/docs/best-practices/payload#GzipCompression)
